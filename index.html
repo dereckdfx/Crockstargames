@@ -1,1 +1,70 @@
-
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#13101e">
+  <meta name="description" content="Descubre VII y las novedades de CrockStar Games.">
+  <title>CrockStar Games — VII</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <header class="header">
+    <a class="brand" href="./" aria-label="CrockStar Games, inicio">
+      <span class="brand-mark" aria-hidden="true">C<span></span></span>
+      <span class="brand-type">CROCKSTAR<small>GAMES</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Principal">
+      <a href="#games">Juegos</a><a href="https://viithegame.vercel.app/novedades.html">Noticias</a><a href="https://viithegame.vercel.app/store">Tienda</a>
+    </nav>
+    <div class="header-actions">
+      <a class="account" href="https://viithegame.vercel.app/signin/user-form" aria-label="Mi cuenta"><span class="account-icon" aria-hidden="true"></span><span>Mi cuenta</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+    </div>
+  </header>
+  <nav class="mobile-nav" id="mobile-menu" aria-label="Menú móvil" hidden>
+    <a href="#games">Juegos <span>↗</span></a>
+    <a href="https://viithegame.vercel.app/novedades.html">Noticias <span>↗</span></a>
+    <a href="https://viithegame.vercel.app/store">Tienda <span>↗</span></a>
+    <a href="https://viithegame.vercel.app/signin/user-form">Mi cuenta <span>↗</span></a>
+  </nav>
+  <main id="main">
+    <section class="showcase" aria-label="Destacados" aria-roledescription="carrusel">
+      <div class="feature" id="feature" data-slide="0">
+        <div class="feature-media">
+          <img id="feature-image" src="assets/vii-standard.webp" alt="Ilustración de VII con sus dos protagonistas" width="1086" height="1448" fetchpriority="high">
+        </div>
+        <div class="feature-content">
+          <p class="eyebrow" id="feature-kicker">CrockStar Games presenta</p>
+          <h1 id="feature-title">VII</h1>
+          <p class="tagline" id="feature-tagline">Tu historia empieza en Oklahoma.</p>
+          <p class="description" id="feature-description">Descubre el mundo de VII, sus personajes y todas sus ediciones.</p>
+          <div class="feature-actions">
+            <a class="btn primary" id="feature-primary" href="https://viithegame.vercel.app/">Descubre VII <span>↗</span></a>
+            <a class="btn secondary" id="feature-secondary" href="https://viithegame.vercel.app/store">Ver ediciones</a>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <div class="slide-identifiers" id="slide-identifiers" aria-label="Seleccionar destacado">
+          <button type="button" data-slide-to="0" aria-current="true" aria-label="Mostrar VII"><span class="number">01</span><span class="slide-label">VII</span><span class="track"><span></span></span></button>
+          <button type="button" data-slide-to="1" aria-current="false" aria-label="Mostrar Oklahoma"><span class="number">02</span><span class="slide-label">Oklahoma</span><span class="track"><span></span></span></button>
+          <button type="button" data-slide-to="2" aria-current="false" aria-label="Mostrar Doomsday"><span class="number">03</span><span class="slide-label">Doomsday</span><span class="track"><span></span></span></button>
+        </div>
+        <button class="play-toggle" id="play-toggle" type="button" aria-label="Pausar carrusel" aria-pressed="false"><span class="pause-icon" aria-hidden="true"></span></button>
+      </div>
+    </section>
+    <section class="catalog" id="games" aria-labelledby="games-heading">
+      <div class="section-heading"><h2 id="games-heading">Descubre VII</h2><a href="https://viithegame.vercel.app/">Sitio oficial ↗</a></div>
+      <div class="cards">
+        <a class="card" href="https://viithegame.vercel.app/"><img src="assets/vii-standard.webp" alt="" loading="lazy" width="1086" height="1448"><div><span>JUEGO</span><h3>VII</h3><span class="card-arrow" aria-hidden="true">↗</span></div></a>
+        <a class="card" href="https://viithegame.vercel.app/novedades.html"><img src="assets/oklahoma.webp" alt="" loading="lazy" width="2172" height="724"><div><span>EL MUNDO DE VII</span><h3>Oklahoma</h3><span class="card-arrow" aria-hidden="true">↗</span></div></a>
+        <a class="card" href="https://viithegame.vercel.app/store"><img src="assets/doomsday.webp" alt="" loading="lazy" width="1320" height="743"><div><span>EDICIONES</span><h3>Doomsday</h3><span class="card-arrow" aria-hidden="true">↗</span></div></a>
+      </div>
+    </section>
+  </main>
+  <footer><a class="footer-brand" href="./">CROCKSTAR GAMES</a><div><a href="https://viithegame.vercel.app/privacidad.html">Privacidad</a><a href="https://viithegame.vercel.app/legal.html">Legal</a></div></footer>
+</body>
+</html>
